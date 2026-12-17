@@ -25,6 +25,10 @@ LANGUAGE ~English~
 	 ~English~
 	 ~Mortis/tra/English/Setup.tra~
 	 
+LANGUAGE ~Simplified Chinese~
+		 ~schinese~
+		 ~Mortis/tra/schinese/Setup.tra~
+
 LANGUAGE ~French (by BohemianReader)~
 	 ~French~
 	 ~Mortis/tra/French/Setup.tra~
